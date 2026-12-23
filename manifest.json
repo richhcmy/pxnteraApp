@@ -1,0 +1,68 @@
+{
+  "manifest_version": 3,
+  "name": "pxnteraApp",
+  "version": "1.1.0",
+  "description": "pxnteraApp: personaliza Haxball con tu propio fondo, colores, tiempo, pelotas de los Mundiales, sonidos y más.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "pxnteraApp: abre Haxball",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "*://*.haxball.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.haxball.com/*"
+      ],
+      "js": [
+        "shared.js",
+        "sound.js",
+        "inject.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "*://*.haxball.com/*"
+      ],
+      "js": [
+        "defaults.js",
+        "content.js",
+        "menu.js",
+        "px.js",
+        "music.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "img/panther.png"
+      ],
+      "matches": [
+        "*://*.haxball.com/*"
+      ]
+    }
+  ]
+}

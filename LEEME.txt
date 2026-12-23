@@ -1,0 +1,7 @@
+pxnteraApp 1.0 - instalacion
+1. Descomprime el zip en una carpeta nueva (manifest.json debe verse directamente dentro).
+2. En Chrome abre chrome://extensions, activa "Modo de desarrollador" y pulsa "Cargar descomprimida".
+3. Abre haxball.com/play.
+   - Pantalla de inicio: WELCOME @tu-nombre y la eleccion de nick.
+   - Lista de salas: pulsa la pantera (o ACCESORIOS arriba a la izquierda) para abrir Fondos, Colores, Tiempo, Comunidad e Imagen.
+   - Ajustes (engranaje dentro de una sala): pestana pxnteraApp (pelotas, jugador, cancha, marcador...) y el limite de FPS en Video.
